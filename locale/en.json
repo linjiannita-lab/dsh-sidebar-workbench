@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar workbench",
+    "description": "Adds a Sidebar workbench entry to the left sidebar. Open it to jump back to a conversation or the plugins page and keep a scratchpad that saves in this browser."
+  }
+}
